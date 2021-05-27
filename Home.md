@@ -1,0 +1,2 @@
+Welcome to the BertBasedCorrectionModels wiki!
+简单记录一下将BERT用于文本纠错任务的思考
